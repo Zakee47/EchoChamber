@@ -1,12 +1,21 @@
-# EchoChamber
+<h1 align="center">EchoChamber</h1>
 
-**AI Expert Roundtable — live voice rooms with grounded AI avatars of real startup experts**
+<p align="center">
+  <b>Bring one startup question to a room with more than one point of view.</b><br>
+  <sub>Voice-roundtable prototype · expert roster · grounding and voice adapters</sub>
+</p>
 
-> Imagine walking into a room with Elena Verna, Paul Graham, Ryo Lu, Brian Chesky, and Boris Cherny — all at once — to discuss YOUR startup problem. They debate each other, challenge your assumptions, and give you advice grounded in everything they've ever published. Any expert, any combination, any problem.
+![The running EchoChamber roster endpoint returning expert records](docs/readme/overview.jpg)
+
+## ▍The demo
+
+![The default-branch mock server responding to the health and expert roster routes](docs/readme/demo.gif)
+
+This is the live local server in mock mode. The default branch has the roster API, room WebSocket scaffold, and adapter packages; its web workspace is still a placeholder. The voice-room experience described below is the project design, not a finished UI. The avatars are simulations, not the people themselves.
 
 ---
 
-## What is EchoChamber?
+## ▍The product design
 
 EchoChamber is a multi-agent AI platform that delivers real-time, voice-based roundtable discussions between AI-generated digital twins of real startup experts and human users. Think **"Clubhouse for AI advisors."**
 
