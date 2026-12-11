@@ -5,13 +5,13 @@
   <sub>Voice-roundtable prototype · expert roster · grounding and voice adapters</sub>
 </p>
 
-![The running EchoChamber roster endpoint returning expert records](docs/readme/overview.jpg)
+![EchoChamber's roundtable with the expert panel and a sample conversation](docs/readme/overview.jpg)
 
 ## ▍The demo
 
-![The default-branch mock server responding to the health and expert roster routes](docs/readme/demo.gif)
+![Drafting a question, choosing a suggested panel, and opening the simulated roundtable](docs/readme/demo.gif)
 
-This is the live local server in mock mode. The default branch has the roster API, room WebSocket scaffold, and adapter packages; its web workspace is still a placeholder. The voice-room experience described below is the project design, not a finished UI. The avatars are simulations, not the people themselves.
+The recording shows the actual [web app on `main`](https://github.com/Zakee47/EchoChamber/tree/main/apps/web), using its built-in mock orchestrator. The repository's default branch, `scaffold/foundation`, predates that frontend. The avatar responses in the clip are simulated; no live model or voice provider is contacted, and the avatars are not the people themselves.
 
 ---
 
@@ -135,7 +135,7 @@ Per-turn retrieval uses Superlinked SIE embed + rerank to pull the 3–4 most re
 ### Installation
 
 ```bash
-git clone https://github.com/Zakee47/EchoChamber.git
+git clone --branch main https://github.com/Zakee47/EchoChamber.git
 cd EchoChamber
 npm install
 ```
