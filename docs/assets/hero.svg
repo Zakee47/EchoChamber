@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="400" viewBox="0 0 1120 400" role="img" aria-labelledby="title desc">
+  <title id="title">EchoChamber roundtable</title>
+  <desc id="desc">An illustrated roundtable with a human seat at the center and a signal passing between expert persona seats.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#18152b"/>
+      <stop offset="1" stop-color="#0b101d"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#8156ff" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#8156ff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#b7a8ed" opacity=".22"/>
+    </pattern>
+    <clipPath id="card"><rect width="1120" height="400" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1120" height="400" fill="url(#background)"/>
+    <path d="M544 0h576v400H544z" fill="url(#grid)"/>
+    <ellipse cx="841" cy="205" rx="266" ry="209" fill="url(#halo)"/>
+    <path d="M66 305h458M558 52v296" stroke="#494461"/>
+    <g font-family="ui-monospace, monospace" font-weight="600" letter-spacing="3">
+      <circle cx="71" cy="68" r="5" fill="#79f1cd"/>
+      <text x="88" y="73" fill="#a1f8dc" font-size="14">ECHOCHAMBER / ROUNDTABLE</text>
+      <text x="66" y="338" fill="#b8afd3" font-size="13">PROMPT  /  PERSONAS  /  TRANSCRIPT</text>
+    </g>
+    <g fill="#f5f1ff" font-family="system-ui, sans-serif" font-size="60" font-weight="750" letter-spacing="-2">
+      <text x="62" y="167">One question.</text>
+      <text x="62" y="232" fill="#c3abff">Many angles.</text>
+    </g>
+    <g fill="none">
+      <circle cx="831" cy="197" r="129" stroke="#675488" stroke-dasharray="3 7"/>
+      <circle cx="831" cy="197" r="94" stroke="#4c3d70"/>
+      <path d="M831 197L831 68M831 197l129 0M831 197v129M831 197H702" stroke="#6e588e"/>
+      <circle cx="831" cy="197" r="39" stroke="#a58bff" stroke-width="2" opacity=".7">
+        <animate attributeName="r" values="39;68;39" dur="4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values=".7;0;.7" dur="4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="831" cy="197" r="129" stroke="#83f5d1" stroke-width="3" stroke-linecap="round" stroke-dasharray="70 741" transform="rotate(-104 831 197)">
+        <animateTransform attributeName="transform" type="rotate" from="-104 831 197" to="256 831 197" dur="8s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+    <g fill="#221a3b" stroke-width="2">
+      <circle cx="831" cy="68" r="31" stroke="#b69aff"/>
+      <circle cx="960" cy="197" r="31" stroke="#eea3d7"/>
+      <circle cx="831" cy="326" r="31" stroke="#81eccf"/>
+      <circle cx="702" cy="197" r="31" stroke="#a8beff"/>
+      <circle cx="831" cy="197" r="38" fill="#392760" stroke="#c7b0ff"/>
+    </g>
+    <g font-family="system-ui, sans-serif" font-weight="700" font-size="12" text-anchor="middle" letter-spacing="1">
+      <text x="831" y="72" fill="#e4d6ff">PROD</text>
+      <text x="960" y="201" fill="#ffd2ee">DSGN</text>
+      <text x="831" y="330" fill="#a1f8dc">GROW</text>
+      <text x="702" y="201" fill="#cedaff">ENG</text>
+      <text x="831" y="202" fill="#f5efff" font-size="15">YOU</text>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="1119" height="399" rx="24" fill="none" stroke="#4e446b"/>
+</svg>
